@@ -21,3 +21,9 @@ Disk space is limited. Avoid heavy images and unnecessary dependencies. Rust is 
 - Docker image built successfully; Compose smoke test passed with the sample config (0 findings, expected).
 - Image size reported by Docker: approximately 187 MB.
 - Git initialization/commit and public remote remain pending.
+
+## Docker optimization update — 2026-12-25
+- Replaced python:3.11-slim with python:3.11-alpine after verifying package compatibility.
+- Removed the Debian-specific useradd command; runtime uses numeric non-root UID/GID 10001.
+- Rebuilt both images and reran Compose smoke tests successfully.
+- Automated regression coverage now includes critical remote download-and-pipe-to-shell detection.
