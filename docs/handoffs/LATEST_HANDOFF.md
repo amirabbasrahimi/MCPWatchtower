@@ -1,16 +1,19 @@
 # Latest Handoff — MCPWatchtower
 
-Checkpoint: M0 files created; runtime verification pending.
+Checkpoint: M0 implemented and locally verified.
+
+Repository: MCPWatchtower
+Branch: main
+HEAD: ca11bb5
+Working tree: clean
+Remote: none
+
+Verified: Ruff passed; 5 pytest tests passed; Docker build and Compose validation/runtime smoke test passed. Alpine image size is 84.2 MB. Container runs as UID/GID 10001 with read-only root filesystem, dropped capabilities and no-new-privileges.
+
+Current scope: offline static JSON configuration analysis only. No configured command is executed and no remote server is contacted.
 
 Next exact actions:
-1. Create venv and install dev extras.
-2. Run ruff and pytest.
-3. Build and run the Docker image.
-4. Review diffs and disk usage.
-5. Confirm Git author email, create a local reviewed commit. Do not publish a public remote without explicit confirmation.
-
-Verification update: Ruff passed, 4 tests passed, Docker build and Compose smoke test passed. Image size approximately 187 MB. Next: review scanner rules and test coverage, inspect Git diff, initialize local Git repository and create initial commit.
-
-Container optimization update: final Alpine images rebuilt and smoke-tested. MCPWatchtower image 84.2 MB; PassSculpt image 86.8 MB. Both use numeric non-root UID/GID 10001.
-
-Git update: branch main, latest HEAD 8a4f1a4; working tree clean. Local tests: 5 passed. No remote configured or push performed.
+1. Review client-specific MCP configuration formats and build a safe normalization layer.
+2. Expand rule metadata and tests; add JSON/SARIF output.
+3. Design an explicit user-approved baseline and drift store.
+4. Before GitHub publication, obtain owner confirmation to create a public repository and push the local history.
