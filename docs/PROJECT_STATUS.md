@@ -20,7 +20,7 @@ Disk space is limited. Avoid heavy images and unnecessary dependencies. Rust is 
 - Pytest: 4 passed.
 - Docker image built successfully; Compose smoke test passed with the sample config (0 findings, expected).
 - Image size reported by Docker: approximately 187 MB.
-- Git initialization/commit and public remote remain pending.
+- Git initialized on main; initial commit 293ffac; latest commit 8a4f1a4; working tree clean. No remote, push or hosted Actions run.
 
 ## Docker optimization update — 2026-12-25
 - Replaced python:3.11-slim with python:3.11-alpine after verifying package compatibility.
