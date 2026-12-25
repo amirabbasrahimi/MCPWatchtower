@@ -2,41 +2,38 @@
 
 Updated: 2026-12-25
 Version: 0.1.0-dev
-Stage: M0 foundation locally verified
+Stage: M0 foundation locally verified; optional LocalDevBridge CLI contract covered by tests.
 
 ## Environment
-Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Compose 5.8.1; 16 GB RAM; approximately 5.5 GB free on /home after setup. GitHub CLI authenticated.
+Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Compose 5.8.1; 16 GB RAM. GitHub CLI was reported authenticated in an earlier environment snapshot; recheck before any GitHub action.
 
 ## Implemented
 - Python CLI and offline static JSON configuration scanner.
-- Initial checks: shell wrappers, remote download-and-pipe-to-shell pattern, @latest package reference, sensitive environment variable names, HTTP endpoints and missing transport targets.
+- Initial checks for shell wrappers, remote download-and-pipe-to-shell pattern, @latest package reference, sensitive environment variable names, HTTP endpoints and missing transport targets.
 - Secret values are not emitted.
-- 5 automated tests.
+- JSON output via --json.
+- 7 automated tests, including CLI JSON/exit-code/secret-non-disclosure contract tests.
 - Multi-stage Alpine Docker image; numeric non-root UID/GID 10001.
 - Compose read-only root filesystem, dropped capabilities and no-new-privileges.
 - GitHub Actions CI and Dependabot configuration.
-- README, SECURITY, CONTRIBUTING, architecture, competitive research, ADR, roadmap, session report and handoff.
+- README, SECURITY, CONTRIBUTING, architecture, competitive research, ADRs, roadmap, session report and handoff.
 
-## Verification
+## Fresh verification in this session
+- Pytest: 7 passed in 0.02s.
 - Ruff check: passed.
-- Pytest: 5 passed.
-- Docker build: passed.
-- Compose config validation: passed.
-- Compose runtime smoke test: passed; sample configuration yielded 0 findings as expected.
-- Final image size: 84.2 MB.
-- Targeted dangerous shell-pattern check confirmed EXEC001 and EXEC002.
+- git diff --check: passed.
+- Docker build and Compose smoke are historical from the earlier handoff; not rerun in this session.
 
 ## Git
 - Branch: main.
-- Initial commit: 293ffac.
-- Current HEAD: ca11bb5.
-- Working tree: clean.
-- No remote configured; no push or hosted GitHub Actions run.
+- HEAD: 7548d3063b1801d58265466d08a60bdc30d87d4e.
+- Working tree now contains uncommitted documentation updates and tests/test_cli.py.
+- No remote configured; no public push or hosted GitHub Actions run.
 
 ## Constraints and limitations
-- Initial parser supports a narrow generic JSON shape; client-specific discovery/normalization is M1 work.
+- Initial parser supports a narrow generic JSON shape; client-specific discovery/normalization remains future work.
 - Static checks are heuristics, not proof of exploitability.
 - No runtime MCP process execution, protocol handshake, tool invocation, baseline store or drift detection yet.
 - No performance benchmark, Windows validation or security audit claimed.
-- Public GitHub publication requires explicit owner confirmation.
-- Rust is deferred until profiling demonstrates a concrete benefit.
+- LocalDevBridge integration is optional and advisory-only; its contract is covered by CLI tests, but the LocalDevBridge adapter is not yet implemented.
+- Rust is deferred until profiling identifies a concrete benefit.
