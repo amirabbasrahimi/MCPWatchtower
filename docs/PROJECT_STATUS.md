@@ -26,10 +26,10 @@ Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Com
 
 ## Git
 - Branch: main.
-- HEAD: caaff44a39b46800234ab6c755447da8ea5d2f09.
+- HEAD: 57b5c186abf59f34a2cff3d91acd95bf52d8efec.
 - Working tree clean after commit.
 - Public repository: https://github.com/amirabbasrahimi/MCPWatchtower
-- origin/main matches local HEAD; GitHub Actions CI for main commit caaff44 completed successfully (run 51789770286).
+- origin/main matches local HEAD; GitHub Actions CI for source commit caaff44 completed successfully (run 51789770286). The subsequent documentation-only commit 57b5c18 did not trigger a new CI run.
 
 ## Constraints and limitations
 - Initial parser supports a narrow generic JSON shape; client-specific discovery/normalization remains future work.

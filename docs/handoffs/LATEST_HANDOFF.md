@@ -5,7 +5,7 @@ Updated: 2026-12-25
 
 Repository: MCPWatchtower
 Branch: main
-HEAD: caaff44a39b46800234ab6c755447da8ea5d2f09
+HEAD: 57b5c186abf59f34a2cff3d91acd95bf52d8efec
 Working tree: clean
 Remote: https://github.com/amirabbasrahimi/MCPWatchtower (public; main pushed)
 
