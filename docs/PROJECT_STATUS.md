@@ -5,7 +5,7 @@ Version: 0.1.0-dev
 Stage: M0 foundation locally verified; optional LocalDevBridge CLI contract covered by tests.
 
 ## Environment
-Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Compose 5.8.1; 16 GB RAM. GitHub CLI was reported authenticated in an earlier environment snapshot; recheck before any GitHub action.
+Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Compose 5.8.1; 16 GB RAM. GitHub CLI authenticated as amirabbasrahimi during repository creation and publication.
 
 ## Implemented
 - Python CLI and offline static JSON configuration scanner.
@@ -26,9 +26,10 @@ Ubuntu 24.04.5 LTS x86_64; Python 3.11.9; Git 2.43.0; Docker 29.10.2; Docker Com
 
 ## Git
 - Branch: main.
-- HEAD: 7548d3063b1801d58265466d08a60bdc30d87d4e.
-- Working tree now contains uncommitted documentation updates and tests/test_cli.py.
-- No remote configured; no public push or hosted GitHub Actions run.
+- HEAD: caaff44a39b46800234ab6c755447da8ea5d2f09.
+- Working tree clean after commit.
+- Public repository: https://github.com/amirabbasrahimi/MCPWatchtower
+- origin/main matches local HEAD; GitHub Actions CI for main commit caaff44 completed successfully (run 51789770286).
 
 ## Constraints and limitations
 - Initial parser supports a narrow generic JSON shape; client-specific discovery/normalization remains future work.

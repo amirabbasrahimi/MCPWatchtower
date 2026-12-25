@@ -5,9 +5,9 @@ Updated: 2026-12-25
 
 Repository: MCPWatchtower
 Branch: main
-HEAD: 7548d3063b1801d58265466d08a60bdc30d87d4e
-Working tree: contains uncommitted documentation updates and tests/test_cli.py
-Remote: none
+HEAD: caaff44a39b46800234ab6c755447da8ea5d2f09
+Working tree: clean
+Remote: https://github.com/amirabbasrahimi/MCPWatchtower (public; main pushed)
 
 Freshly verified in this session:
 - Pytest: 7 passed in 0.02s.
