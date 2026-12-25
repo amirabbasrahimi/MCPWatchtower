@@ -1,0 +1,10 @@
+services:
+  mcpwatchtower:
+    build: .
+    image: mcpwatchtower:local
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ./examples:/workspace:ro
+    command: ["/workspace/mcp-config.example.json"]
